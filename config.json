@@ -1,0 +1,7 @@
+{
+  "docs_dir": "docs",
+  "model": "anthropic/claude-haiku-5.5",
+  "top_k": 8,
+  "max_page_chars": 3500,
+  "bot_name": "Помощник по инструкциям котлов"
+}
